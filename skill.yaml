@@ -1,5 +1,0 @@
-name: "ppt-studio"
-title: "PPT Studio"
-description: "Make presentations the right way per scene: native editable PPTX for files that must be handed in or revised, single-file HTML slides for screen talks, Gamma only as a confirmed quick-draft route. Outline first, one point per slide, verify by rendering before claiming done."
-category: "Documents"
-include_in_prompt: true
