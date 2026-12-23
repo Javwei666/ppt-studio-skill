@@ -1,0 +1,13 @@
+{
+  "name": "javwei666",
+  "owner": {
+    "name": "Javwei666"
+  },
+  "plugins": [
+    {
+      "name": "ppt-studio",
+      "source": "./",
+      "description": "Scene-first PPT/presentation skill for AI agents: pick editable PPTX, HTML slides, or confirmed Gamma by scene."
+    }
+  ]
+}

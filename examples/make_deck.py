@@ -123,7 +123,7 @@ TOTAL = 8
 slides = []
 
 # ---------- 1 封面 ----------
-s = Slide("开场：这份 PPT 本身就是用新建的 ppt_studio 技能做的，原生可编辑、带备注，今天用它讲清三条路线怎么选。")
+s = Slide("开场：这份 PPT 本身就是用新建的 ppt-studio 技能做的，原生可编辑、带备注，今天用它讲清三条路线怎么选。")
 s.shape(0, 0, 13.333, 7.5, fill=BG)
 s.shape(0, 0, 0.16, 7.5, fill=CYAN)
 for r in range(5):
@@ -294,8 +294,8 @@ for v in (0, 4, 8, 12):
 s.text(0.75, 6.62, 3.4, 0.35, [P("来源：2026-12-22 只读审计", 14, False, MUTED)])
 slides.append(s)
 
-# ---------- 7 ppt_studio 流程 ----------
-s = base(7, TOTAL, "我 们 的 解 法", "ppt_studio：先选路线，再动手")
+# ---------- 7 ppt-studio 流程 ----------
+s = base(7, TOTAL, "我 们 的 解 法", "ppt-studio：先选路线，再动手")
 s.notes = "新技能的流程：先说清场景，按场景选路线，制作时大纲先行一页一观点，最后渲染逐页验收，没验证不算做完。"
 steps = [
     ("1 · 说场景", "交文件？\n投屏？赶草稿？", CYAN),
@@ -323,7 +323,7 @@ s.text(1.1, 5.75, 11.2, 0.85,
 slides.append(s)
 
 # ---------- 8 结尾 ----------
-s = Slide("收尾：以后做 PPT 直接说主题和场景，比如周报交文件 8 页，我按 ppt_studio 选路线、制作、验收后交付。")
+s = Slide("收尾：以后做 PPT 直接说主题和场景，比如周报交文件 8 页，我按 ppt-studio 选路线、制作、验收后交付。")
 s.shape(0, 0, 13.333, 7.5, fill=BG)
 s.shape(0, 0, 0.16, 7.5, fill=AMBER)
 for r in range(5):

@@ -1,0 +1,20 @@
+{
+  "name": "ppt-studio",
+  "version": "0.2.0",
+  "description": "Scene-first presentation skill: editable PPTX for hand-in files, single-file HTML slides for screen talks, Gamma only as a confirmed quick draft.",
+  "author": {
+    "name": "Javwei666"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ppt",
+    "powerpoint",
+    "pptx",
+    "slides",
+    "presentation",
+    "gamma",
+    "agent-skills",
+    "claude-code",
+    "codex"
+  ]
+}

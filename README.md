@@ -11,6 +11,27 @@ discipline whichever route is picked.
 多数 AI 做 PPT 的工具只押一种输出格式。ppt-studio 是一个「选路线」的
 技能：先按场景在三条路线里选对，再用同一套大纲、排版与验收纪律落地。
 
+## Install / 安装
+
+```bash
+npx skills add Javwei666/ppt-studio-skill
+```
+
+Claude Code:
+
+```text
+/plugin marketplace add Javwei666/ppt-studio-skill
+/plugin install ppt-studio@javwei666
+```
+
+Or manually copy `skills/ppt-studio/` into your agent's skills
+directory (e.g. `~/.claude/skills/` or `~/.codex/skills/`).
+也可以手动复制 `skills/ppt-studio/` 到你的 Agent 技能目录。
+
+Companion repo: [agent-skills](https://github.com/Javwei666/agent-skills)
+— five audited agent skills (skill safety vetting, curation, ops
+review, compliant web data, UI/UX). 姊妹仓库 agent-skills。
+
 ## The three routes / 三条路线
 
 | Scene 场景 | Route 路线 | Why 为什么 |
@@ -41,28 +62,27 @@ discipline whichever route is picked.
 
 ## Install / 安装使用
 
-This repo is a single skill: `SKILL.md` (plus `skill.yaml` metadata
-for catalogs that read it). Works with any agent that supports the
+This repo is a single skill: `skills/ppt-studio/SKILL.md` (plus
+`skills/ppt-studio/skill.yaml` metadata for catalogs that read it). Works with any agent that supports the
 SKILL.md convention (Claude Code, Codex, Cursor, and similar).
 
-本仓库就是一个技能：核心是 `SKILL.md`（另有 `skill.yaml` 元数据）。
+本仓库就是一个技能：核心是 `skills/ppt-studio/SKILL.md`（另有同目录 `skill.yaml` 元数据）。
 适用于支持 SKILL.md 约定的 Agent（Claude Code、Codex、Cursor 等）。
 
 **Option A — clone into your skills directory:**
 
 ```bash
 git clone https://github.com/Javwei666/ppt-studio-skill.git
-# then point your agent at the cloned folder, or copy SKILL.md
-# into your agent's skills directory, e.g.:
+# then copy skills/ppt-studio/ into your agent's skills directory, e.g.:
 #   Claude Code: ~/.claude/skills/ppt-studio/SKILL.md
 #   Codex:       ~/.codex/skills/ppt-studio/SKILL.md
 ```
 
-**Option B — manual copy:** download `SKILL.md` and place it wherever
+**Option B — manual copy:** download `skills/ppt-studio/SKILL.md` and place it wherever
 your agent loads skills from. No dependencies, no install scripts,
 nothing to run.
 
-**方式 B — 手动复制：** 下载 `SKILL.md` 放到你的 Agent 加载技能的
+**方式 B — 手动复制：** 下载 `skills/ppt-studio/SKILL.md` 放到你的 Agent 加载技能的
 目录即可。零依赖、没有安装脚本、不用运行任何东西。
 
 Then just ask, for example: “Make me an 8-slide weekly report deck,

@@ -1,0 +1,13 @@
+# ppt-studio
+
+Scene-first presentation skill for AI agents: pick the route before designing. Hand-in/editable files get native editable PPTX, screen talks get single-file HTML slides, Gamma only as an explicitly confirmed quick draft. MIT licensed, zero dependencies.
+
+Install: npx skills add Javwei666/ppt-studio-skill
+Claude Code: /plugin marketplace add Javwei666/ppt-studio-skill then /plugin install ppt-studio@javwei666
+
+## Skill
+- ppt-studio — Make PPT/PowerPoint/slides/decks/presentations per scene; outline first, one point per slide, speaker notes, verify by rendering. Path: skills/ppt-studio/SKILL.md
+
+Example generator: examples/make_deck.py (standard-library Python, builds an editable 8-slide PPTX)
+Audit summary: docs/audit-summary.md
+Companion repo: agent-skills (five audited agent skills) https://github.com/Javwei666/agent-skills
