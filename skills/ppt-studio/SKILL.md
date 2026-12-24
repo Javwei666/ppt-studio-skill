@@ -44,6 +44,41 @@ most common failure, not ugly slides.
   outline grounded in the source (no invented numbers), show the
   outline, then pick PPTX or HTML by the scene above.
 
+## Reference-deck route: match a deck the user likes
+
+When the user supplies a reference (template PPTX, PDF, or screenshots)
+plus their own content (outline, paper, script), do not start from a
+blank style. Method absorbed 2026-12-24 from forguse/ref-to-pptx-skill
+(MIT; see Sources), rewritten in our own words; the package itself is
+not installed and its scripts are not run.
+
+1. **Ask what must match.** The same reference has different uses:
+   "match its layout and type, adapt to my content" (free to reflow),
+   "school/company template, replace content only" (keep master,
+   fonts, fixed layout), or "keep only the logo/header" (fix just
+   those). Confirm which before building; guessing wrong wastes the
+   whole deck.
+2. **Extract a visual spec first.** From the reference, write down:
+   page size/margins, title and body type sizes and weights, palette
+   roles, alignment grid, recurring elements (header, footer, page
+   numbers, figure captions). This spec, not vibes, drives the build.
+3. **Preview before exporting.** Build an HTML (or rendered-image)
+   preview of every slide first and screenshot each page. Record a
+   one-line observation per page (alignment, overflow, caption
+   readability) before producing the final file; fix in preview,
+   where iteration is cheap.
+4. **Export editable, then diff against preview.** Final PPTX keeps
+   native editable objects; open it and compare page by page with
+   the preview screenshots for font substitution, line-wrap shifts,
+   image cropping, and position drift. Report any page that could
+   not be matched.
+5. **Fonts are a licensing question, not just a style one.** If the
+   reference uses a font the user may not have rights to, say which
+   slides are affected and offer a licensed substitute or ask the
+   user to supply the font; never silently embed or redistribute a
+   font file. Short display titles may be rendered as transparent
+   PNGs only with the user's OK, and must be labeled non-editable.
+
 ## Build workflow
 
 1. **Brief in one pass.** Audience, purpose, slide count, scene
@@ -127,3 +162,10 @@ what was actually verified:
   (swap tokens, reskin the deck), layout/animation taxonomy as a
   checklist. Not absorbed: the large theme/layout template bulk and
   its over-broad trigger description.
+- **forguse/ref-to-pptx-skill** (MIT, audited 2026-12-24) — kept:
+  reference-deck route above (match-level question, visual spec
+  extraction, HTML preview + per-page screenshot observations before
+  export, preview-vs-PPTX diff, font-licensing caution). Not absorbed:
+  its Python/Node toolchain, setup script that auto-downloads
+  dependencies and PPT Master, font index/sample book bulk, and
+  bundled templates.
